@@ -1,13 +1,6 @@
-Co dát na GitHub
-👉 minimálně:
-📁 repo
-├── USES_pipeline_J012.py   ✅ tvůj skript
-└── README.md               ✅ popis (to teď uděláme)
-
-
-✅ README – HOTOVÝ TEXT (klidně zkopíruj)
 🔷 Název
 # NGÚP pipeline – J012_USES_ZUR_p (ÚSES ze ZÚR JMK)
+
 
 🔷 Popis
 Tento skript slouží k automatizovanému převodu dat ÚSES ze záměrů ZÚR Jihomoravského kraje
@@ -15,13 +8,12 @@ do struktury požadované Národním geoportálem územního plánování (NGÚP
 
 Pipeline provádí celý proces:
 - výběr ÚSES prvků ze záměrů
-- převod do GeoPackage
+- převod do GeoPackage ze shapefile
 - vytvoření NGÚP struktury
 - naplnění atributů
 - výpočet prostorové logiky (RBCNRBK)
 - vyčištění dat
 - export finálního datasetu pro validátor NGÚP
-
 
 
 🔷 Vstupní data
